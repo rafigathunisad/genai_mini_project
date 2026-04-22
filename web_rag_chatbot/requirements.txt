@@ -1,0 +1,9 @@
+streamlit
+requests
+beautifulsoup4
+langchain
+langchain-community
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+google-generativeai
